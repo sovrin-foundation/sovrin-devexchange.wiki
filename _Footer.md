@@ -1,2 +1,2 @@
 ### We want your feedback 📥
-If you have an idea for improving the _Code With Us_ process or the content in this wiki, please [open an issue](https://github.com/BCDevExchange/code-with-us/issues/new) and share your ideas.
+If you have an idea for improving the _Code With Us_ process or the content in this wiki, please [open an issue](https://github.com/sovrin-foundation/sovrin-devexchange/issues/new) and share your ideas.
